@@ -1,5 +1,5 @@
 /* يقدّم ملفات الموقع بعد فك تشفيرها محليًا على الجهاز (Cache Storage). */
-const VERSION = 'mxc0xxgk';
+const VERSION = 'mxc87pj2';
 const CACHE = 'ga-m-' + VERSION;
 const SCOPE = new URL(self.registration.scope).pathname;
 const PREFIX = SCOPE + 'm/';
